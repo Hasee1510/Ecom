@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Your Cart - ShopEasy</title>
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header>
+    <h1>ShopEasy</h1>
+    <nav id="nav"></nav>
+  </header>
+
+  <main>
+    <h2>Your cart</h2>
+    <p id="message"></p>
+
+    <table id="cart-table" hidden>
+      <thead>
+        <tr><th>Product</th><th>Price</th><th>Quantity</th><th>Subtotal</th><th></th></tr>
+      </thead>
+      <tbody id="cart-body"></tbody>
+      <tfoot>
+        <tr><td colspan="3"><strong>Total</strong></td><td id="cart-total"></td><td></td></tr>
+      </tfoot>
+    </table>
+        <button id="checkout-btn" class="checkout" hidden>Place order</button>
+  </main>
+
+  <script src="{{ url_for('static', filename='js/common.js') }}"></script>
+  <script src="{{ url_for('static', filename='js/cart.js') }}"></script>
+</body>
+</html>

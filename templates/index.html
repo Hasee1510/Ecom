@@ -1,0 +1,74 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+
+  <title>ShopEasy | Discover Your Favorites</title>
+  <meta name="description" content="Discover quality products at great prices with ShopEasy.">
+
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+
+  <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+<body>
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="/" class="brand">Shop<span>Easy.</span></a>
+      <nav id="nav"></nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="hero-content">
+        <span class="eyebrow">WELCOME TO SHOPEASY</span>
+        <h1>Find something<br><span>you'll love.</span></h1>
+        <p>Explore our collection of carefully selected products, all in one place.</p>
+        <a href="#products" class="hero-link">Explore collection <span>→</span></a>
+      </div>
+      <div class="hero-decoration">
+        <span class="hero-circle"></span>
+        <span class="hero-label">SHOP SMART.<br>LIVE BETTER.</span>
+      </div>
+    </section>
+
+    <section class="products-section" id="products">
+      <div class="section-heading">
+        <div>
+          <span class="eyebrow">OUR COLLECTION</span>
+          <h2>Explore products</h2>
+          <p>Find the right product for you.</p>
+        </div>
+      </div>
+
+      <div class="filters">
+        <div class="search-box">
+          <span>⌕</span>
+          <input type="text" id="search" placeholder="Search products...">
+        </div>
+
+        <select id="category">
+          <option value="">All categories</option>
+        </select>
+      </div>
+
+      <p id="message" role="status" aria-live="polite"></p>
+      <div id="product-grid" class="grid"></div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a href="/" class="brand">Shop<span>Easy.</span></a>
+    <p>Simple shopping. Better choices.</p>
+    <small>© 2026 ShopEasy. All rights reserved.</small>
+  </footer>
+
+  <script src="{{ url_for('static', filename='js/common.js') }}"></script>
+  <script src="{{ url_for('static', filename='js/app.js') }}"></script>
+</body>
+</html>
